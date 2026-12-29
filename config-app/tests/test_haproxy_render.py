@@ -4,7 +4,7 @@ Ausfuehren (aus dem Repo-Root):
     python -m unittest discover -s config-app/tests -v
 
 Optional zusaetzlich mit echter Syntaxpruefung durch `haproxy -c` in einem
-Container: HAPROXY_IMAGE auf ein HAProxy-Image setzen (z. B. haproxy:3.4.7 oder
+Container: HAPROXY_IMAGE auf ein HAProxy-Image setzen (z. B. haproxy:3.4.11 oder
 das lokal gebaute Plattform-Image). Ohne die Variable wird dieser Teil uebersprungen.
 """
 import datetime
