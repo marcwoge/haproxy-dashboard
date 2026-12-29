@@ -160,7 +160,7 @@ services:
   # verifies them against the internal root (mounted read-only above). Without the
   # "ca" profile this service never runs and the platform behaves exactly as before.
   step-ca:
-    image: smallstep/step-ca:0.28.1
+    image: smallstep/step-ca:0.31.0
     container_name: acme-step-ca
     profiles: ["ca"]
     environment:
