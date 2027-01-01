@@ -1,4 +1,4 @@
-FROM python:3.14.10-slim
+FROM python:3.15.3-slim
 
 # Versionsstempel (wird von der GitHub Action mit dem Release-Tag gesetzt)
 ARG APP_VERSION=dev
